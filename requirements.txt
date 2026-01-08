@@ -1,0 +1,5 @@
+py_rpautom
+pandas
+pdf2image
+easyocr
+"paddleocr[all]"
